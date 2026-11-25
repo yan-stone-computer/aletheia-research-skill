@@ -12,7 +12,7 @@
   <a href="#-30-秒开始"><img src="https://img.shields.io/badge/Codex-Skill-17324D" alt="Codex Skill"></a>
   <a href="SKILL.md"><img src="https://img.shields.io/badge/Capabilities-14-B84A3A" alt="14 capabilities"></a>
   <a href="THIRD_PARTY_NOTICES.md"><img src="https://img.shields.io/badge/License-Mixed-C58A2B" alt="Mixed license"></a>
-  <a href="https://github.com"><img src="https://img.shields.io/badge/GitHub-Publish-24292F" alt="GitHub"></a>
+  <a href="https://github.com/yan-stone-computer/aletheia-research-skill"><img src="https://img.shields.io/badge/GitHub-Repository-24292F" alt="GitHub"></a>
 </p>
 
 <p align="center">
@@ -65,13 +65,13 @@ flowchart LR
 ### Windows
 
 ```powershell
-git clone https://github.com/YOUR_ACCOUNT/aletheia-research-skill.git "$env:USERPROFILE\.codex\skills\aletheia-research"
+git clone https://github.com/yan-stone-computer/aletheia-research-skill.git "$env:USERPROFILE\.codex\skills\aletheia-research"
 ```
 
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/YOUR_ACCOUNT/aletheia-research-skill.git "$HOME/.codex/skills/aletheia-research"
+git clone https://github.com/yan-stone-computer/aletheia-research-skill.git "$HOME/.codex/skills/aletheia-research"
 ```
 
 然后在新开的 Codex 对话中直接说：
