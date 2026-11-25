@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 360" role="img" aria-labelledby="title desc">
+  <title id="title">Aletheia Research wordmark</title>
+  <desc id="desc">An elegant serif wordmark for an evidence-first research system.</desc>
+  <g transform="translate(78 58)">
+    <path d="M8 214L92 20L176 214" fill="none" stroke="#10263B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M44 160H140" stroke="#B7995B" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="92" cy="20" r="9" fill="#B7995B"/>
+    <circle cx="8" cy="214" r="9" fill="#B7995B"/>
+    <circle cx="176" cy="214" r="9" fill="#B7995B"/>
+  </g>
+  <text x="310" y="168" fill="#10263B" font-family="Georgia, 'Times New Roman', serif" font-size="112" letter-spacing="15">ALETHEIA</text>
+  <line x1="314" y1="203" x2="1260" y2="203" stroke="#B7995B" stroke-width="2"/>
+  <text x="318" y="258" fill="#5B6773" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="18">RESEARCH · EVIDENCE · METHOD</text>
+</svg>

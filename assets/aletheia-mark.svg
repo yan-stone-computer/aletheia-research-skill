@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Aletheia Research mark</title>
+  <desc id="desc">A geometric evidence prism with three connected research nodes.</desc>
+  <rect x="18" y="18" width="476" height="476" rx="112" fill="#10263B"/>
+  <rect x="28" y="28" width="456" height="456" rx="102" fill="none" stroke="#F4EFE4" stroke-opacity=".16" stroke-width="2"/>
+  <g fill="none" stroke="#C4A568" stroke-linecap="round">
+    <circle cx="256" cy="256" r="174" stroke-opacity=".28" stroke-width="2"/>
+    <path d="M92 320C155 260 197 224 256 154C315 224 357 260 420 320" stroke-opacity=".5" stroke-width="2"/>
+    <path d="M118 197C176 225 216 244 256 294C296 244 336 225 394 197" stroke-opacity=".22" stroke-width="2"/>
+  </g>
+  <path d="M158 364L256 126L354 364" fill="none" stroke="#F4EFE4" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M206 292H306" stroke="#C4A568" stroke-width="14" stroke-linecap="round"/>
+  <g fill="#C4A568">
+    <circle cx="256" cy="126" r="16"/>
+    <circle cx="158" cy="364" r="16"/>
+    <circle cx="354" cy="364" r="16"/>
+  </g>
+  <g fill="#F4EFE4" fill-opacity=".72">
+    <circle cx="164" cy="176" r="5"/>
+    <circle cx="348" cy="176" r="5"/>
+    <circle cx="256" cy="402" r="5"/>
+    <circle cx="88" cy="256" r="4"/>
+    <circle cx="424" cy="256" r="4"/>
+  </g>
+</svg>

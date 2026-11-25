@@ -1,0 +1,5 @@
+interface:
+  display_name: "学术展示与成果转化"
+  short_description: "把论文转成排版文件、PPT、海报、报告与技术交底资料"
+  default_prompt: "使用 $research-dissemination 把论文转成可展示的成果包。"
+  brand_color: "#0F766E"

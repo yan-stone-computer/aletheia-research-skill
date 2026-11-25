@@ -1,0 +1,5 @@
+interface:
+  display_name: "文献全景与证据库"
+  short_description: "多源检索、去重、精读卡片与可追溯证据地图的构建工具"
+  default_prompt: "使用 $literature-map 为这个问题建立可核验的文献全景。"
+  brand_color: "#0F766E"

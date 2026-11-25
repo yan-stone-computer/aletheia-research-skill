@@ -1,0 +1,5 @@
+interface:
+  display_name: "AI实验执行与复现"
+  short_description: "规划训练、评估、算力、运行日志与可复现实验资产管理"
+  default_prompt: "使用 $experiment-operations 规划并运行这个AI实验。"
+  brand_color: "#0F766E"

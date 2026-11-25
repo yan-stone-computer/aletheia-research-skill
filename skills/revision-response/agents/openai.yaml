@@ -1,0 +1,5 @@
+interface:
+  display_name: "返修、回复与重投"
+  short_description: "拆解审稿意见、规划补实验并保证修改包逐项一致的工具"
+  default_prompt: "使用 $revision-response 把这些审稿意见整理成可执行返修方案。"
+  brand_color: "#0F766E"

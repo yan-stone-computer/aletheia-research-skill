@@ -1,0 +1,5 @@
+interface:
+  display_name: "研究方案与实验设计"
+  short_description: "把假设转成可证伪预测、公平比较、消融设计与停止条件"
+  default_prompt: "使用 $experiment-protocol 把这个假设设计成可复现实验。"
+  brand_color: "#0F766E"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "统计分析与结果归因"
+  short_description: "检查统计、误差、稳健性、替代解释与结论支持边界的方法"
+  default_prompt: "使用 $results-statistics 分析结果并判断能支持哪些结论。"
+  brand_color: "#0F766E"

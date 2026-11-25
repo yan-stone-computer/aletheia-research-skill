@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Aletheia Research orchestration map</title>
+  <desc id="desc">Four research lanes with evidence gates, cross-review, and a first-principles correction loop.</desc>
+  <rect width="1600" height="900" fill="#F7F4EE"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="90" y="86" fill="#10263B" font-family="Georgia, 'Times New Roman', serif" font-size="44" letter-spacing="5">ALETHEIA RESEARCH</text>
+    <text x="92" y="124" fill="#7A6A4C" font-size="19" letter-spacing="5">AN EVIDENCE OPERATING SYSTEM FOR STEM</text>
+    <line x1="90" y1="154" x2="1510" y2="154" stroke="#CBB98E" stroke-width="2"/>
+
+    <g transform="translate(90 218)">
+      <text x="0" y="0" fill="#10263B" font-size="22" font-weight="700" letter-spacing="3">01 · FRAME</text>
+      <line x1="0" y1="22" x2="320" y2="22" stroke="#B7995B" stroke-width="3"/>
+      <text x="0" y="72" fill="#263747" font-size="31">Question</text>
+      <text x="0" y="112" fill="#5E6A74" font-size="20">scope · falsifiability</text>
+      <text x="0" y="164" fill="#263747" font-size="31">Literature</text>
+      <text x="0" y="204" fill="#5E6A74" font-size="20">map · counterevidence</text>
+      <text x="0" y="256" fill="#263747" font-size="31">Claim frame</text>
+      <text x="0" y="296" fill="#5E6A74" font-size="20">what can be proved</text>
+    </g>
+    <g transform="translate(475 218)">
+      <text x="0" y="0" fill="#10263B" font-size="22" font-weight="700" letter-spacing="3">02 · BUILD</text>
+      <line x1="0" y1="22" x2="320" y2="22" stroke="#B7995B" stroke-width="3"/>
+      <text x="0" y="72" fill="#263747" font-size="31">Protocol</text>
+      <text x="0" y="112" fill="#5E6A74" font-size="20">baselines · prediction</text>
+      <text x="0" y="164" fill="#263747" font-size="31">Experiment</text>
+      <text x="0" y="204" fill="#5E6A74" font-size="20">run · log · reproduce</text>
+      <text x="0" y="256" fill="#263747" font-size="31">Analysis</text>
+      <text x="0" y="296" fill="#5E6A74" font-size="20">effect · uncertainty</text>
+    </g>
+    <g transform="translate(860 218)">
+      <text x="0" y="0" fill="#10263B" font-size="22" font-weight="700" letter-spacing="3">03 · COMMUNICATE</text>
+      <line x1="0" y1="22" x2="320" y2="22" stroke="#B7995B" stroke-width="3"/>
+      <text x="0" y="72" fill="#263747" font-size="31">Figures</text>
+      <text x="0" y="112" fill="#5E6A74" font-size="20">question · evidence</text>
+      <text x="0" y="164" fill="#263747" font-size="31">Manuscript</text>
+      <text x="0" y="204" fill="#5E6A74" font-size="20">argument · claim map</text>
+      <text x="0" y="256" fill="#263747" font-size="31">Citation</text>
+      <text x="0" y="296" fill="#5E6A74" font-size="20">identity · context</text>
+    </g>
+    <g transform="translate(1245 218)">
+      <text x="0" y="0" fill="#10263B" font-size="22" font-weight="700" letter-spacing="3">04 · CHALLENGE</text>
+      <line x1="0" y1="22" x2="265" y2="22" stroke="#B7995B" stroke-width="3"/>
+      <text x="0" y="72" fill="#263747" font-size="31">Cross-review</text>
+      <text x="0" y="112" fill="#5E6A74" font-size="20">independent lenses</text>
+      <text x="0" y="164" fill="#263747" font-size="31">Revise</text>
+      <text x="0" y="204" fill="#5E6A74" font-size="20">evidence first</text>
+      <text x="0" y="256" fill="#263747" font-size="31">Deliver</text>
+      <text x="0" y="296" fill="#5E6A74" font-size="20">paper · slides · code</text>
+    </g>
+
+    <g fill="#10263B">
+      <circle cx="205" cy="128" r="5"/>
+      <circle cx="590" cy="128" r="5"/>
+      <circle cx="975" cy="128" r="5"/>
+      <circle cx="1360" cy="128" r="5"/>
+    </g>
+    <g fill="none" stroke="#B7995B" stroke-width="3">
+      <path d="M90 600H1510"/>
+      <path d="M214 600L238 576L262 600L238 624Z"/>
+      <path d="M599 600L623 576L647 600L623 624Z"/>
+      <path d="M984 600L1008 576L1032 600L1008 624Z"/>
+      <path d="M1369 600L1393 576L1417 600L1393 624Z"/>
+    </g>
+    <g fill="#5E6A74" font-size="18" text-anchor="middle">
+      <text x="238" y="661">problem worth solving</text>
+      <text x="623" y="661">falsifiable evidence</text>
+      <text x="1008" y="661">claim-source alignment</text>
+      <text x="1393" y="661">defensible contribution</text>
+    </g>
+
+    <path d="M1393 730C1280 842 396 842 238 730" fill="none" stroke="#8C9AA6" stroke-width="2" stroke-dasharray="9 8"/>
+    <path d="M238 730L254 739L248 721Z" fill="#8C9AA6"/>
+    <text x="816" y="827" fill="#5E6A74" font-size="18" letter-spacing="2" text-anchor="middle">FIRST-PRINCIPLES CORRECTION LOOP</text>
+    <text x="816" y="856" fill="#7A6A4C" font-size="16" text-anchor="middle">When a core assumption fails, return to Frame; do not polish past contradictory evidence.</text>
+  </g>
+</svg>

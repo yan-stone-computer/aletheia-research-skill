@@ -1,0 +1,5 @@
+interface:
+  display_name: "科研进程与资产治理"
+  short_description: "管理项目状态、证据账本、里程碑、恢复点与科研交接资产"
+  default_prompt: "使用 $research-ops 整理当前项目状态和可恢复的科研资产。"
+  brand_color: "#0F766E"

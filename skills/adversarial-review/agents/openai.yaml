@@ -1,0 +1,5 @@
+interface:
+  display_name: "交叉审稿与第一性原理反驳"
+  short_description: "组织多视角独立评审，寻找拒稿风险并保留关键学术分歧"
+  default_prompt: "使用 $adversarial-review 模拟独立交叉评审并找出致命问题。"
+  brand_color: "#0F766E"

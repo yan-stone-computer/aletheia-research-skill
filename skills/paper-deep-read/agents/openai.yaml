@@ -1,0 +1,5 @@
+interface:
+  display_name: "论文精读与证据综合"
+  short_description: "重建作者真实路径、公式逻辑、证据边界与未报告项的方法"
+  default_prompt: "使用 $paper-deep-read 真正讲透这篇论文的方法与证据边界。"
+  brand_color: "#0F766E"

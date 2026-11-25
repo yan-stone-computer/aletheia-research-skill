@@ -1,0 +1,5 @@
+interface:
+  display_name: "Aletheia Orchestrator"
+  short_description: "跨阶段协调选题、文献、实验、分析、写作与多视角评审工作台"
+  default_prompt: "使用 $research-command 为当前研究建立阶段计划和证据门禁。"
+  brand_color: "#0F766E"

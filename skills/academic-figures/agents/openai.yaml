@@ -1,0 +1,5 @@
+interface:
+  display_name: "科研图表与视觉表达"
+  short_description: "设计数据图、机制图并执行投稿级视觉与一致性审计流程"
+  default_prompt: "使用 $academic-figures 为这份论文设计并审计核心图表。"
+  brand_color: "#0F766E"

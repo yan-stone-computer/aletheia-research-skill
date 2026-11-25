@@ -1,0 +1,5 @@
+interface:
+  display_name: "选题定界与第一性原理审查"
+  short_description: "从第一性原理收敛问题并评估创新性、风险与可行性边界"
+  default_prompt: "使用 $research-scoping 从第一性原理审查这个研究方向。"
+  brand_color: "#0F766E"
